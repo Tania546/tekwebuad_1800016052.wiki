@@ -9,4 +9,4 @@ Langkah-langkah Instalasi NodeJS
 - Instalasi NodeJs di Windows, lalu ikuti panduannya seperti menginstal aplikasi lainnya pada Windows, lalu untuk memastikan NodeJs udah terinstal dengan baik  dan sudah terdaftar di path (untuk Windows), buka jendela baru terminal atau cmd lalu ketikkan perintah berikut:
 node -v dan npm -v
 Kedua perintah di atas berfungsi untuk mengecek nomor versi  nodejs dan npm. Apabila nomor versi muncul maka itu artinya nodejs dan npm sudah siap digunakan.
-![image](https://user-images.githubusercontent.com/62320821/76930020-1a52ff80-6918-11ea-984f-492134ace772.png)
+
